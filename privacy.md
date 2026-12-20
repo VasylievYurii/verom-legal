@@ -1,0 +1,76 @@
+# Privacy Policy for VeRom
+
+Last updated: 20 December 2026
+
+This policy explains what data the VeRom Android app ("VeRom", "we") collects, why, who receives it and what choices you have. The data controller is the developer of VeRom, based in Romania. Contact: uraplanetianin@gmail.com.
+
+## 1. Data we collect
+
+**Without an account.** Your learning progress, favourites, settings and reminders are stored on your device. If Android backup is enabled on your phone, Google may include this data in your device backup.
+
+**If you create an account (optional).** We use Google Firebase Authentication and Firebase Realtime Database to store:
+- your email address and user ID; with Google Sign-In, also your Google account name and profile photo link. Passwords are handled by Firebase, and we cannot see them;
+- learning progress, favourites, streak, course and journey results, league results, and Premium status.
+
+**If you use leagues and friends (optional).** We store your chosen display name, nickname, invite code, level, XP, streak, league, friends and friend requests. Other signed-in users can see your display name, nickname, invite code, level, XP, streak and league. They can find you by nickname, invite code or your exact email address.
+
+**If you report an error.** We receive the task, the reason, your comment, the app version, app language, device model and Android version, and your user ID if you are signed in.
+
+**Purchases.** Google Play processes payments. We receive the purchase status, not your card details.
+
+**Invitations.** On first launch the app reads the Google Play install referrer to recognise a friend's invite link.
+
+**Technical data.** Google services used by the app receive data such as your IP address when the app connects to them.
+
+We do not request access to your device location, contacts, camera or microphone.
+
+## 2. Advertising
+
+The free version shows banner ads from **Google AdMob**. Premium removes ads.
+
+Google and its advertising partners may collect and use, through the app:
+- your advertising ID and other device or app identifiers;
+- your IP address, which can be used to estimate approximate location;
+- ad views and clicks, app interactions, and diagnostic and device information.
+
+This data is used to deliver, limit and measure ads, to prevent fraud and, where permitted, to personalise ads. Third parties may store and read identifiers on your device for these purposes.
+
+More information: [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) and the [Google Privacy Policy](https://policies.google.com/privacy).
+
+**Your choices**
+- In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent through a Google consent form before it requests ads. The form lists the partners involved.
+- You can change or withdraw your consent at any time in the app: **Profile → About → Ad privacy choices**.
+- You can reset or delete your advertising ID in your Android settings.
+
+## 3. Why we use data and legal bases
+
+- **To provide the service** (account, sync, leagues, purchases): performance of a contract.
+- **To show ads**: your consent where required by law, otherwise our legitimate interest in funding the free version.
+- **To fix errors and keep the service secure**: our legitimate interest.
+- **To send reminders on your device**: your permission, which you can turn off in Profile or Android settings.
+
+## 4. Who receives data
+
+We do not sell your data for money. Data is processed by:
+- Google (Firebase, AdMob, Google Play, Google Sign-In);
+- the advertising partners listed in the consent form, according to your choices;
+- other VeRom users, only for the league and friends data described above;
+- authorities, where the law requires it.
+
+Our Firebase database is hosted in the European Union (Belgium). Google may also process data in other countries under its own transfer safeguards.
+
+## 5. Retention and deletion
+
+Account data is kept while your account exists. You can delete your account and its cloud data at any time in the app: **Profile → Account → Delete account**. Without the app, write to uraplanetianin@gmail.com from the email address of the account, and we will delete it within 30 days, except where the law requires us to keep something. Error reports you sent remain without a link to an existing account, and a friend request you sent may keep your former internal user ID until the recipient removes it. Data stored only on your device is removed when you clear the app's data or uninstall the app.
+
+## 6. Your rights
+
+Depending on your country, you may ask for access to, correction, deletion, restriction or a copy of your data, object to its use, and withdraw consent. Write to uraplanetianin@gmail.com. You may also complain to your data protection authority. In Romania this is ANSPDCP (dataprotection.ro).
+
+## 7. Children
+
+VeRom is not intended for anyone under 16, and we do not knowingly collect their personal data. If you believe a child has given us data, contact us and we will delete it.
+
+## 8. Changes
+
+We will publish changes on this page and update the date above.
