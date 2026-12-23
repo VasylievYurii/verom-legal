@@ -1,14 +1,14 @@
 # Delete your VeRom account
 
-This page explains how to delete an account in the VeRom Android app.
+This page explains how to delete an account in the VeRom apps for Android and iPhone.
 
 ## In the app
 
 1. Open VeRom and go to **Profile**.
 2. In **Account**, tap **Delete account**.
-3. Confirm with your password or Google account.
+3. Confirm with your password, or by signing in again with Google or Apple.
 
-Deletion is immediate and cannot be undone.
+Deletion is immediate and cannot be undone. If you used Sign in with Apple, we also ask Apple to revoke VeRom's access to your Apple Account.
 
 ## Without the app
 
@@ -22,5 +22,5 @@ Your sign-in account, email, display name, nickname, invite code, learning progr
 
 - Error reports you sent about exercises. They contain an internal user ID that no longer belongs to any account.
 - A friend request you sent may keep that internal ID until the recipient removes it.
-- Purchase records are kept by Google Play under Google's own policy.
-- Progress stored on your phone stays until you clear the app's data or uninstall VeRom.
+- Purchase records are kept by the store you paid in, Google Play or the App Store, under its own policy.
+- Progress stored on your phone stays until you uninstall VeRom or, on Android, clear the app's data.
