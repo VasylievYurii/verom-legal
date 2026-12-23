@@ -1,6 +1,6 @@
 # VeRom support
 
-Questions, problems or ideas? Write to us in English, Ukrainian or Romanian: our contact address is at the top of the [privacy policy](privacy.html). Please tell us your phone model, the app version (shown in **Profile**) and what happened. A screenshot helps.
+Questions, problems or ideas? Write to us in English, Ukrainian or Romanian: [uraplanetianin@gmail.com](mailto:uraplanetianin@gmail.com). Please tell us your phone model, the app version (shown in **Profile**) and what happened. A screenshot helps.
 
 Never send us your password.
 
@@ -23,7 +23,7 @@ See [Delete your account](delete-account.html).
 
 ## Українською
 
-Опишіть проблему, модель телефону й версію застосунку (вона є у **Профілі**) і напишіть нам: адреса є на початку [політики приватності](privacy.html). Ніколи не надсилайте нам пароль.
+Опишіть проблему, модель телефону й версію застосунку (вона є у **Профілі**) і напишіть нам: [uraplanetianin@gmail.com](mailto:uraplanetianin@gmail.com). Ніколи не надсилайте нам пароль.
 
 - **Преміум куплено, але уроки закриті.** На iPhone відкрийте екран Преміуму й натисніть «Відновити покупки» з тим самим акаунтом Apple. Якщо під час покупки ви користувалися акаунтом VeRom, увійдіть у нього.
 - **Повернення коштів** оформлює магазин, де ви платили: [Apple](https://reportaproblem.apple.com) або [Google Play](https://support.google.com/googleplay/answer/2479637).
