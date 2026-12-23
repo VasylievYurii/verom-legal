@@ -1,24 +1,24 @@
 # Privacy Policy for VeRom
 
-Last updated: 20 December 2026
+Last updated: 23 December 2026
 
-This policy explains what data the VeRom Android app ("VeRom", "we") collects, why, who receives it and what choices you have. The data controller is the developer of VeRom, based in Romania. Contact: uraplanetianin@gmail.com.
+This policy explains what data the VeRom apps for Android and iPhone ("VeRom", "we") collects, why, who receives it and what choices you have. The data controller is the developer of VeRom, based in Romania. Contact: uraplanetianin@gmail.com.
 
 ## 1. Data we collect
 
-**Without an account.** Your learning progress, favourites, settings and reminders are stored on your device. If Android backup is enabled on your phone, Google may include this data in your device backup.
+**Without an account.** Your learning progress, favourites, settings and reminders are stored on your device. If device backup is enabled on your phone, Google (Android) or Apple (iPhone) may include this data in your backup.
 
 **If you create an account (optional).** We use Google Firebase Authentication and Firebase Realtime Database to store:
-- your email address and user ID; with Google Sign-In, also your Google account name and profile photo link. Passwords are handled by Firebase, and we cannot see them;
+- your email address and user ID; with Google Sign-In, also your Google account name and profile photo link; with Sign in with Apple (iPhone), the name and email address you choose to share, which can be a private relay address created by Apple. Passwords are handled by Firebase, and we cannot see them;
 - learning progress, favourites, streak, course and journey results, league results, and Premium status.
 
-**If you use leagues and friends (optional).** We store your chosen display name, nickname, invite code, level, XP, streak, league, friends and friend requests. Other signed-in users can see your display name, nickname, invite code, level, XP, streak and league. They can find you by nickname, invite code or your exact email address.
+**If you use leagues and friends (optional, Android only).** We store your chosen display name, nickname, invite code, level, XP, streak, league, friends and friend requests. Other signed-in users can see your display name, nickname, invite code, level, XP, streak and league. They can find you by nickname, invite code or your exact email address.
 
-**If you report an error.** We receive the task, the reason, your comment, the app version, app language, device model and Android version, and your user ID if you are signed in.
+**If you report an error (Android only).** We receive the task, the reason, your comment, the app version, app language, device model and Android version, and your user ID if you are signed in.
 
-**Purchases.** Google Play processes payments. We receive the purchase status, not your card details.
+**Purchases.** Google Play or the Apple App Store processes payments. We receive the purchase status, not your card details. If you are signed in, we store the Premium status in your account so that it works on your other devices.
 
-**Invitations.** On first launch the app reads the Google Play install referrer to recognise a friend's invite link.
+**Invitations (Android only).** On first launch the app reads the Google Play install referrer to recognise a friend's invite link.
 
 **Technical data.** Google services used by the app receive data such as your IP address when the app connects to them.
 
@@ -26,7 +26,9 @@ We do not request access to your device location, contacts, camera or microphone
 
 ## 2. Advertising
 
-The free version shows banner ads from **Google AdMob**. Premium removes ads.
+**The iPhone app has no ads and does not track you.** The rest of this section applies to the Android app only.
+
+The free Android version shows banner ads from **Google AdMob**. Premium removes ads.
 
 Google and its advertising partners may collect and use, through the app:
 - your advertising ID and other device or app identifiers;
@@ -47,12 +49,13 @@ More information: [How Google uses information from sites or apps that use our s
 - **To provide the service** (account, sync, leagues, purchases): performance of a contract.
 - **To show ads**: your consent where required by law, otherwise our legitimate interest in funding the free version.
 - **To fix errors and keep the service secure**: our legitimate interest.
-- **To send reminders on your device**: your permission, which you can turn off in Profile or Android settings.
+- **To send reminders on your device**: your permission, which you can turn off in Profile or Android settings (Android only).
 
 ## 4. Who receives data
 
 We do not sell your data for money. Data is processed by:
-- Google (Firebase, AdMob, Google Play, Google Sign-In);
+- Google (Firebase and Google Sign-In; on Android also AdMob and Google Play);
+- Apple (App Store purchases and Sign in with Apple, on iPhone);
 - the advertising partners listed in the consent form, according to your choices;
 - other VeRom users, only for the league and friends data described above;
 - authorities, where the law requires it.
@@ -61,7 +64,7 @@ Our Firebase database is hosted in the European Union (Belgium). Google may also
 
 ## 5. Retention and deletion
 
-Account data is kept while your account exists. You can delete your account and its cloud data at any time in the app: **Profile → Account → Delete account**. Without the app, write to uraplanetianin@gmail.com from the email address of the account, and we will delete it within 30 days, except where the law requires us to keep something. Error reports you sent remain without a link to an existing account, and a friend request you sent may keep your former internal user ID until the recipient removes it. Data stored only on your device is removed when you clear the app's data or uninstall the app.
+Account data is kept while your account exists. You can delete your account and its cloud data at any time in the app: **Profile → Account → Delete account**. If you used Sign in with Apple, we also ask Apple to revoke VeRom's access to your Apple Account. Without the app, write to uraplanetianin@gmail.com from the email address of the account, and we will delete it within 30 days, except where the law requires us to keep something. Error reports you sent remain without a link to an existing account, and a friend request you sent may keep your former internal user ID until the recipient removes it. Data stored only on your device is removed when you clear the app's data or uninstall the app.
 
 ## 6. Your rights
 
